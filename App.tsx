@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import ResearchDesk from './ResearchDesk';
-import ResearchDesk from './ResearchDesk';
 import { Activity, ArrowLeft, ArrowRight, BookOpen, ChevronRight, CircleHelp, DoorOpen, FileText, Headphones, LockKeyhole, MessageCircle, Move, Search, Settings2, Sparkles, Star, X, Map, RotateCcw } from 'lucide-react';
 
 type Room = 'bedroom'|'hallway'|'kitchen'|'study'|'lab'|'archive';
