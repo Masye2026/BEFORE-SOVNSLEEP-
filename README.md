@@ -1,49 +1,43 @@
 # BEFORE SØVNSLEEP?
 
-An original, browser-based mystery adventure built with React, TypeScript and Vite. It is structured as a Vercel-ready web game.
+An original mystery-adventure web game built with React, TypeScript and Vite.
 
-## Deploy to GitHub + Vercel
+## Deploy with Vercel
 
-1. Download and unzip the project.
-2. Create a new repository on GitHub.
-3. Upload the **contents** of the `before-sovnsleep` folder to the repository (so `package.json` is at the repository root).
-4. In Vercel, choose **Add New → Project**, import that GitHub repository and deploy.
-5. Vercel should detect Vite. Build command: `npm run build`; output directory: `dist`.
+This repository is already connected to GitHub. In Vercel:
 
-No environment variables or backend account are required for this build.
+1. Choose **Add New → Project**.
+2. Import **Masye2026/BEFORE-SOVNSLEEP-**.
+3. Keep the detected Vite settings:
+   - Build command: `npm run build`
+   - Output directory: `dist`
+   - Install command: `npm install`
+4. Select **Deploy**.
 
-## Run locally (optional)
+No environment variables or backend account are required for the current version.
+
+## Play locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open the local URL printed by Vite. Keep the terminal running while playing. `npm run typecheck` runs the TypeScript check.
+## Game systems
 
-## Included game systems
-
-- A four-chapter mystery with a complete Season One ending.
-- Character creation: name, age, optional pronouns and family setup.
-- Age-personalised learning explanations and adjustable learning age.
-- Explorable bedroom, hallway, kitchen, family study, research lab and archive.
-- Click-to-walk and WASD / arrow-key movement.
-- Interactive objects, hidden clues, NPC encounters and room transitions.
-- Family dialogue choices and a relationship-trust variable.
-- Evidence board with clue-pair logic.
-- Three knowledge-under-pressure science scenarios: EEG signal quality, circadian timing and wearable sleep estimates.
-- Research archive covering EEG, sleep stages, circadian rhythms, wearables and memory.
-- Optional strawberry tile-matching activity; rewards do not block the main story.
-- Local save, settings, reduced-motion preference and optional browser speech synthesis for dialogue.
+- Four-chapter mystery with a Season One ending.
+- Character setup with name, age, pronouns and family configuration.
+- Age-adjusted learning explanations.
+- Six explorable locations with click-to-move and keyboard movement.
+- Interactive objects, clues, family dialogue and relationship tracking.
+- Evidence board and research archive.
+- Educational simulations covering EEG signal quality, circadian timing and wearable sleep estimates.
+- Optional strawberry puzzle activity; it never blocks the main story.
+- Local save, audio settings and reduced-motion preference.
 - Responsive desktop and mobile layouts.
 
-## Controls
+## Notes
 
-- Click/tap an open area of a room to move.
-- Use WASD or the arrow keys on a keyboard.
-- Select the glowing markers to inspect objects and people.
-- Use the story action buttons to begin each knowledge challenge when its required clues have been found.
+This is a playable first-season web-game build, not a finished AAA production. Characters and environments are CSS illustrations with animated effects rather than full 3D assets. Dialogue uses the browser's built-in speech synthesis when available; it is not custom AI voice acting and voice quality varies by device. Progress is saved on the current device; cloud sync and native mobile apps are not included yet.
 
-## Important limitations
-
-This is a complete playable first-season web-game build, not a finished AAA production. Environments and characters are CSS illustrations with animated effects, not a full 3D art pipeline. Dialogue voice uses the browser's built-in speech synthesis when available; it is not custom AI voice acting and voice quality varies by device. This version has no accounts, cloud save/sync, external AI hint service, professional voice recordings, or native iOS/macOS wrappers. Local saves stay in the same browser on the same device. Science scenarios are fictional educational content, not medical training or medical advice.
+All medical scenarios are fictional educational simulations, not medical training or clinical guidance.
