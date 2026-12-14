@@ -38,3 +38,47 @@
 .auth-panel .text-input{background:#131e18;border-color:#3c493d}
 .auth-panel .text-input:focus{border-color:var(--gold)}
 @media(max-width:760px){.auth-screen{display:block;padding:75px 24px 30px;min-height:calc(100vh - 136px)}.auth-screen>.back-link{left:24px;top:24px}.auth-panel{max-width:none;padding:35px 0}.auth-art{display:none}.auth-panel h2{font-size:42px}.auth-disclaimer{font-size:7px}}
+
+/* CINEMATIC SCENE PASS — layered environments, lighting and character illustration */
+.house-scene{height:clamp(430px,52vw,620px);max-height:620px;background:linear-gradient(180deg,#101d20 0%,#263d3a 48%,#1b2822 100%);box-shadow:0 32px 90px #0008,inset 0 0 0 1px #d8c9a52b}
+.house-scene:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,#07110d18 0%,transparent 30%,#07100bd9 100%),radial-gradient(ellipse at 50% 40%,transparent 35%,#050a08a6 100%);mix-blend-mode:multiply}
+.house-scene:before{z-index:2;background:linear-gradient(90deg,#0b14128a,transparent 18%,transparent 82%,#0b14128a),radial-gradient(ellipse at 52% 38%,#c7ad7b24,transparent 57%);pointer-events:none}
+.scene-window{border:10px solid #28362e;box-shadow:0 0 0 1px #d8c6a044,0 0 80px #9bb9b51e,inset 0 0 35px #020807;transform:perspective(900px) rotateY(-3deg);animation:windowBreath 8s ease-in-out infinite alternate}
+.scene-window:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,#d6e4d52a,transparent 35%,transparent 70%,#c5a46a16);pointer-events:none}
+.scene-city{height:58%;background:linear-gradient(180deg,transparent,#101c1b),repeating-linear-gradient(90deg,#111d1b 0 17px,#293a34 18px 20px,#0b1513 21px 36px);filter:drop-shadow(0 -6px 14px #8ea89b1c)}
+.scene-furniture{filter:drop-shadow(0 20px 20px #0008);border-radius:2px}
+.furniture-a:before,.furniture-b:before{content:"";position:absolute;inset:8px;background:repeating-linear-gradient(90deg,#d9c59a0b 0 1px,transparent 1px 28px);pointer-events:none}
+.scene-rug{position:absolute;left:24%;bottom:4%;width:45%;height:16%;z-index:0;background:radial-gradient(ellipse,#6c725c 0%,#424e40 62%,transparent 70%);transform:perspective(180px) rotateX(35deg);opacity:.6}
+.scene-door{position:absolute;right:5%;top:12%;width:15%;height:73%;border:8px solid #27382e;background:linear-gradient(110deg,#53614b,#27382f 60%,#17251e);box-shadow:inset 0 0 0 1px #c7b88a55,0 18px 40px #0007;z-index:1}
+.scene-door:before{content:"";position:absolute;inset:8%;border:1px solid #c5a46a55;background:linear-gradient(145deg,#ffffff08,transparent 50%)}
+.scene-door:after{content:"";position:absolute;right:12%;top:54%;width:7px;height:7px;border-radius:50%;background:#d6b77d;box-shadow:0 0 12px #d6b77d}
+.scene-lamp{position:absolute;right:31%;top:23%;width:3px;height:105px;background:#c2a875;z-index:2;transform:rotate(3deg);box-shadow:0 0 5px #c5a46a66}
+.scene-lamp:before{content:"";position:absolute;top:-13px;left:-21px;width:45px;height:29px;background:linear-gradient(180deg,#e4d0a0,#a78b59);clip-path:polygon(25% 0,75% 0,100% 100%,0 100%);filter:drop-shadow(0 0 25px #e0bd784d)}
+.scene-lamp:after{content:"";position:absolute;top:12px;left:-120px;width:245px;height:250px;background:radial-gradient(ellipse,#d4b77a1c,transparent 68%);pointer-events:none}
+.scene-plant{position:absolute;right:5%;bottom:19%;z-index:3;color:#718e68;font-size:50px;filter:drop-shadow(0 5px 9px #0008)}
+.scene-character{width:76px;height:144px;z-index:6;transform:translate(-50%,-70%);transition:left .22s cubic-bezier(.2,.7,.2,1),top .22s cubic-bezier(.2,.7,.2,1);filter:drop-shadow(0 15px 12px #0009)}
+.character-art{position:absolute;inset:0;width:100%;height:100%;overflow:visible;animation:characterIdle 3.8s ease-in-out infinite;transform-origin:50% 90%}
+.char-shadow{bottom:-4px;left:0;width:76px;height:17px;background:#020604bb;filter:blur(7px)}
+.char-glow{inset:20% -12%;background:radial-gradient(ellipse,#c5a46a22,transparent 70%);filter:blur(18px);z-index:-1}
+.scene-character:after{content:"";position:absolute;bottom:6%;left:50%;width:1px;height:35%;background:linear-gradient(transparent,#d8c18b42,transparent);filter:blur(4px)}
+.scene-npc{width:65px;height:122px;z-index:5;filter:drop-shadow(0 12px 9px #0009)}
+.scene-npc i{position:absolute;top:0;left:19px;width:28px;height:34px;border-radius:46% 46% 40% 40%;background:linear-gradient(110deg,#b17d62,#e0b18e 55%,#815b49)}
+.scene-npc b{position:absolute;left:8px;top:31px;width:49px;height:82px;border-radius:17px 17px 5px 5px;background:linear-gradient(90deg,#1b2c25,#596650 50%,#26392e);border:1px solid #c5b58a55}
+.scene-npc small{position:absolute;bottom:-15px;left:0;right:0;text-align:center;color:#c9b98f;font:8px var(--mono);letter-spacing:.15em}
+.scene-vignette{z-index:3;box-shadow:inset 0 0 130px #02060488,inset 0 -70px 90px #02060477}
+.scene-hint{z-index:5;background:#101a16b8;border:1px solid #c8b68a2a;padding:9px 12px;backdrop-filter:blur(12px)}
+.room-hallway{background:linear-gradient(90deg,#101c19,#3b4639 50%,#101a16)}
+.room-hallway .scene-window{left:40%;width:20%;height:24%;top:6%;opacity:.45}
+.room-hallway .scene-furniture{box-shadow:inset 0 0 25px #0008,0 18px 40px #0009}
+.room-kitchen{background:linear-gradient(180deg,#1c2b29,#4a4635 62%,#1c241d)}
+.room-kitchen .scene-window{left:10%;width:23%;height:29%}
+.room-study{background:linear-gradient(180deg,#202d2b,#4c3e2e 66%,#1b211b)}
+.room-study .scene-window{left:58%;width:20%;height:32%;opacity:.65}
+.room-lab{background:radial-gradient(ellipse at 52% 43%,#47665c,#152722 65%,#0a1511)}
+.room-lab .scene-window{border-color:#314a40;background:linear-gradient(145deg,#0c1c20,#25413e);box-shadow:0 0 55px #76a99430}
+.room-lab .scene-lamp{display:none}
+.room-archive{background:radial-gradient(ellipse at 50% 35%,#52462e,#1b241d 65%,#0c120e)}
+.room-archive .scene-window{opacity:.1}
+@keyframes characterIdle{0%,100%{transform:translateY(0) rotate(-.5deg)}50%{transform:translateY(-3px) rotate(.5deg)}}
+@keyframes windowBreath{0%{filter:brightness(.88)}100%{filter:brightness(1.12)}}
+@media(max-width:700px){.house-scene{height:clamp(400px,65vh,560px)}.scene-character{width:62px;height:119px}.scene-hint{font-size:7px;left:10px;bottom:10px}.scene-window{left:8%;width:35%;height:37%}.scene-door{right:2%;width:20%}.scene-lamp{right:27%}}
